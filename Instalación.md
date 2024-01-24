@@ -37,7 +37,7 @@ Asegúrate de tener las siguientes variables de entorno en tu archivo .env
 2- Ejecuta la imagen de Docker (cambia el puerto si es necesario)
 
 ```bash
-  PORT=3002 npm run docker:run
+  PORT=3001 npm run docker:run
 ```
 
 ## Instalación con Node.js (sin contenedor)
